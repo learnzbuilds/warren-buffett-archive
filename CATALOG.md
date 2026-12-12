@@ -1,6 +1,11 @@
 # Warren E. Buffett Communications Archive — Complete Catalog
 
-This catalog indexes all **252 documents** (**3,203,565 words**, 17.6 MB) in the repository, organized by collection and date.
+This catalog indexes the **252-document communications corpus** (**3,203,565 words**, 17.6 MB), organized by collection and date.
+
+## Companion indexes
+
+- [Correspondence and personal accounts](09-correspondence-and-personal-accounts/README.md) covers 405 source records, including 203 in [firsthand recollections and reported correspondence](09-correspondence-and-personal-accounts/firsthand-recollections.md) with dates and verification status.
+- [Books Buffett recommended](08-recommended-books/) links to Buffett’s recommendations.
 
 ## Summary by Collection
 

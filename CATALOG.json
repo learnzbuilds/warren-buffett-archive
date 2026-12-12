@@ -3,6 +3,23 @@
   "compiled_date": "2026-12-03",
   "total_documents": 252,
   "total_words": 3203565,
+  "companion_indexes": [
+    {
+      "title": "Correspondence and personal accounts",
+      "path": "09-correspondence-and-personal-accounts/README.md",
+      "records": 405,
+      "sections": [
+        {
+          "path": "09-correspondence-and-personal-accounts/README.md",
+          "records": 202
+        },
+        {
+          "path": "09-correspondence-and-personal-accounts/firsthand-recollections.md",
+          "records": 203
+        }
+      ]
+    }
+  ],
   "categories": [
     {
       "folder": "01-partnership-letters",
